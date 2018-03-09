@@ -1,7 +1,6 @@
 Welcome to the 240842_STIW3054 wiki!
 
-No. | No matrik | Nama
+No | Matric Number | Name
 -|-|-
-1|240842|Nur diyana
-2|240377|siti najihah
-3|240803|Adam Rustam
+1| 240842| Diyana
+2| 240377|Najihah
